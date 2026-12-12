@@ -29,3 +29,6 @@ dist-ssr
 !.dev.vars.example
 .env*
 !.env.example
+# Playwright CLI output (may contain credentials)
+.playwright-cli/
+/test-results/
